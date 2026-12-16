@@ -272,51 +272,51 @@
           <div class="round-border">
 
             <h3>Player of the Month</h3>
-            <h5>October 2026</h5>
+            <h5>Nov/Dec 2026</h5>
             <h5>Metropolitan</h5>
             <p style="font-size:16px">
-              <b>Nick Delia</b><br /><img src="/images/acha-team-icons/stac.png" alt="" width="30" height="30" style="vertical-align:middle; height:30px; width:30px;">
-              <a href="//st-thomas-aquinas-college.shtml">STAC</a><br>
-              3 G, 5 A, 8 PTS<br>
-              1 PPG, 1 GWG<br>
-              2 Games Played
-            </p>
-            <p style="font-size:16px">
-              <b>Nico Lamono</b><br /><img src="/images/acha-team-icons/fordham.png" alt="" width="30" height="30" style="vertical-align:middle; height:30px; width:30px;">
-              <a href="/members/fordham-university.shtml">Fordham</a><br>
-              3-0<br>
-              .898&nbsp;SV%<br>
-              3.91 GAA
-            </p>
-            <h5>Atlantic East</h5>
-            <p style="font-size:16px">
-              <b>Nico Buglione</b><br /><img src="/images/acha-team-icons/hofstra.png" alt="" width="30" height="30" style="vertical-align:middle; height:30px; width:30px;">
-              <a href="/members/hofstra-university.shtml">Hofstra</a><br>
-              16 G, 10 A, 26 PTS<br>
-                3 PPG, 4 GWG<br>
-              6 Games Played
-            </p>
-            <p style="font-size:16px">
-              <b>Frank Boal</b><br /><img src="/images/acha-team-icons/columbia.png" alt="" width="30" height="30" style="vertical-align:middle; height:30px; width:30px;">
-              <a href="/members/columbia-university.shtml">Columbia</a><br>
-              2-0<br>
-              .933&nbsp;SV%<br>
-              1.50 GAA
-            </p>
-            <h5>Atlantic West</h5>
-            <p style="font-size:16px">
-              <b>Noah Bergin</b><br /><img src="/images/acha-team-icons/njit.png" alt="" width="30" height="30" style="vertical-align:middle; height:30px; width:30px;">
-              <a href="/members/new-jersey-institute-of-technology.shtml">NJIT</a><br>
-              3 G, 7 A, 10 PTS<br>
-                3 PPG, 1 GWG<br>
+              <b>Shane Reidy</b><br /><img src="/images/acha-team-icons/fairfield.png" alt="" width="30" height="30" style="vertical-align:middle; height:30px; width:30px;">
+              <a href="/members/fairfield-university.shtml">Fairfield</a><br>
+              6 G, 2 A, 8 PTS<br>
+              2 PPG, 1 GWG<br>
               4 Games Played
             </p>
             <p style="font-size:16px">
-              <b>Matthew Shrader</b><br /><img src="/images/acha-team-icons/tcnj.png" alt="" width="30" height="30" style="vertical-align:middle; height:30px; width:30px;">
-              <a href="/members/the-college-of-new-jersey.shtml">TCNJ</a><br>
+              <b>Brian Brusco</b><br /><img src="/images/acha-team-icons/sacred-heart.png" alt="" width="30" height="30" style="vertical-align:middle; height:30px; width:30px;">
+              <a href="/members/sacred-heart-university.shtml">Sacred Heart</a><br>
+              2-0<br>
+              .973&nbsp;SV%<br>
+              1.00 GAA
+            </p>
+            <h5>Atlantic East</h5>
+            <p style="font-size:16px">
+              <b>Chris Lerner</b><br /><img src="/images/acha-team-icons/columbia.png" alt="" width="30" height="30" style="vertical-align:middle; height:30px; width:30px;">
+              <a href="/members/columbia-university.shtml">Columbia</a><br>
+              9 G, 13 A, 22 PTS<br>
+              1 PPG, 2 GWG<br>
+              5 Games Played
+            </p>
+            <p style="font-size:16px">
+              <b>Ben Cloutier</b><br /><img src="/images/acha-team-icons/usmma.png" alt="" width="30" height="30" style="vertical-align:middle; height:30px; width:30px;">
+              <a href="/members/united-states-merchant-marine-academy-at-kings-point.shtml">USMMA</a><br>
               4-1<br>
-              .947&nbsp;SV%<br>
-              1.77 GAA
+              .917&nbsp;SV%<br>
+              2.80 GAA
+            </p>
+            <h5>Atlantic West</h5>
+            <p style="font-size:16px">
+              <b>Liran Ullman</b><br /><img src="/images/acha-team-icons/seton-hall.png" alt="" width="30" height="30" style="vertical-align:middle; height:30px; width:30px;">
+              <a href="/members/seton-hall-university.shtml">Seton Hall</a><br>
+              1 G, 6 A, 7 PTS<br>
+              1 GWG<br>
+              3 Games Played
+            </p>
+            <p style="font-size:16px">
+              <b>Jack Cozine</b><br /><img src="/images/acha-team-icons/stevens.png" alt="" width="30" height="30" style="vertical-align:middle; height:30px; width:30px;">
+              <a href="/members/stevens-institute-of-technology.shtml">Stevens</a><br>
+              2-0<br>
+              .905&nbsp;SV%<br>
+              2.50 GAA
             </p>
             <p><a class="btn btn-secondary" href="/mchc/player-of-the-month.shtml" role="button">View All</a></p>
           </div>

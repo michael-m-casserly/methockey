@@ -34,6 +34,67 @@ td {
 </style>
 <table cellpadding="2" cellspacing="2" border="1" class="TableStandard">
     <tr class="TableHeader">
+    	<td colspan="3" align="center">Nov/Dec 2026</td>
+    </tr>
+	<tr class="TableHeader">
+    	<td colspan="3" align="center">Metropolitan</td>
+    </tr>
+	<tr>
+    	<td><span class="PlayerOfTheMonth"># 91 Shane Reidy</span></td>
+        <td><img src="/images/acha-team-icons/fairfield.png" alt="Fairfield University" width="30" height="30" style="vertical-align:middle; height:30px; width:30px;"> <a href="/members/fairfield-university.shtml">Fairfield</a></td>
+        <td>6 G, 2 A, 8 PTS <br>
+              2 PPG, 1 GWG<br>
+              4 Games Played</td>
+    </tr>
+    <!--tr>
+    	<td colspan="3"><img src="/images/player-of-the-month/2026-11_Metro_Delia.png" alt="Metropolitan Player of the Month" height="333" width="500"></td>
+    </tr-->
+	<tr>
+    	<td><span class="PlayerOfTheMonth"># 35 Brian Brusco</span></td>
+        <td><img src="/images/acha-team-icons/sacred-heart.png" alt="Sacred Heart University" width="30" height="30" style="vertical-align:middle; height:30px; width:30px;"> <a href="/members/sacred-heart-university.shtml">Sacred Heart</a></td>
+        <td>2-0, 1.00&nbsp;GAA, .973&nbsp;SV%</td>
+    </tr>
+	<tr class="TableHeader">
+    	<td colspan="3" align="center">Atlantic East</td>
+    </tr>
+	<tr>
+    	<td><span class="PlayerOfTheMonth">#19 Chris Lerner</span></td>
+        <td><img src="/images/acha-team-icons/columbia.png" alt="Columbia University" width="30" height="30" style="vertical-align:middle; height:30px; width:30px;"> <a href="/members/columbia-university.shtml">Columbia</a></td>
+        <td>9 G, 13 A, 22 PTS<br>
+                 1 PPG, 2 GWG<br>
+              5 Games Played</td>
+    </tr>
+	<tr>
+    	<td><span class="PlayerOfTheMonth">#35 Ben Cloutier</span></td>
+        <td><img src="/images/acha-team-icons/usmma.png" alt="USMMA" width="30" height="30" style="vertical-align:middle; height:30px; width:30px;"> <a href="/members/united-states-merchant-marine-academy-at-kings-point.shtml">USMMA</a></td>
+        <td>4-1, 2.80&nbsp;GAA, .917&nbsp;SV%</td>
+    </tr>
+    <!--tr>
+    	<td colspan="3"><img src="/images/player-of-the-month/2025-11_12_Atlantic.jpg" alt="Atlantic Player of the Month" height="500" width="500"></td>
+    </tr-->
+	<tr class="TableHeader">
+    	<td colspan="3" align="center">Atlantic West</td>
+    </tr>
+	<tr>
+    	<td><span class="PlayerOfTheMonth">#56 Liran Ullman</span></td>
+        <td><img src="/images/acha-team-icons/seton-hall.png" alt="Seton Hall University" width="30" height="30" style="vertical-align:middle; height:30px; width:30px;"> <a href="/members/seton-hall-university.shtml">Seton Hall</a></td>
+        <td>1 G, 6 A, 7 PTS<br>
+                1 GWG<br>
+              3 Games Played</td>
+    </tr>
+	<tr>
+    	<td><span class="PlayerOfTheMonth">#1 Jack Cozine</span></td>
+        <td><img src="/images/acha-team-icons/stevens.png" alt="Stevens Institute of Technology" width="30" height="30" style="vertical-align:middle; height:30px; width:30px;"> <a href="/members/stevens-institute-of-technology.shtml">Stevens</a></td>
+        <td>2-0, 2.50&nbsp;GAA, .905&nbsp;SV%</td>
+    </tr>
+    <!--tr>
+    	<td colspan="3"><img src="/images/player-of-the-month/2025-11_12_Atlantic.jpg" alt="Atlantic Player of the Month" height="500" width="500"></td>
+    </tr-->
+    <tr>
+    	<td colspan="3"></td>
+    </tr>
+
+    <tr class="TableHeader">
     	<td colspan="3" align="center">October 2026</td>
     </tr>
 	<tr class="TableHeader">
